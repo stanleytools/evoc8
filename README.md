@@ -6,9 +6,10 @@ Each one is written up as a bug ticket inside the running app.
 ## How this works
 
 1. The app starts on its own. After about a minute a "Storefront" preview tab opens
-   next to the code. If it does not, open the Ports panel at the bottom and click the
-   globe icon next to "Storefront". If the Ports panel is empty, run `npm start` in a
-   terminal.
+   next to the code. If the preview shows an error or a blank page, click the reload
+   arrow at the top of the preview once. If it still does not load, open the Ports panel
+   at the bottom and click the globe icon next to "Storefront". If the Ports panel is
+   empty, run `npm start` in a terminal.
 2. Drag the preview tab to the right side so the code and the shop sit side by side.
 3. Pick an exercise with the numbered buttons at the top of the preview. Start with number 1.
 4. Read the ticket, reproduce the bug in the preview, then find and fix it in the code.

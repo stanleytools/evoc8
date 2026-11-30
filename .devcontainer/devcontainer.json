@@ -1,6 +1,9 @@
 {
   "name": "Storefront exercise",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:22",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "updateContentCommand": "npm ci",
   "postAttachCommand": "npm start",
   "forwardPorts": [5173],
