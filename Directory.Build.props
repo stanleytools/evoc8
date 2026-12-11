@@ -1,0 +1,6 @@
+<Project>
+  <!-- Build output goes to one .build folder, so the source folders stay clean. -->
+  <PropertyGroup>
+    <ArtifactsPath>$(MSBuildThisFileDirectory).build</ArtifactsPath>
+  </PropertyGroup>
+</Project>

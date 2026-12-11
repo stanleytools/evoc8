@@ -1,0 +1,16 @@
+{
+  "name": "workshop-exercise",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Live exercises: C#, ASP.NET Core, SQL Server and AWS",
+  "scripts": {
+    "check": "node scripts/check.js",
+    "watch": "node scripts/check.js --watch",
+    "try": "node scripts/try.js",
+    "call": "node scripts/call.js",
+    "sql": "node scripts/sql.js"
+  },
+  "dependencies": {
+    "mssql": "^11.0.3"
+  }
+}

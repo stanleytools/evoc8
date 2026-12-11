@@ -1,0 +1,21 @@
+{
+  "aws": {
+    "s3": {
+      "buckets": [
+        {
+          "name": "workshop-attachments",
+          "objects": [
+            {
+              "key": "work-orders/1002/inspection-report.txt",
+              "text": "Inspection report, work order 1002. Skid steer loader. Hydraulic filter clogged, drive belt worn."
+            },
+            {
+              "key": "work-orders/1004/site-notes.txt",
+              "text": "Site notes, work order 1004. Mini excavator. Brake pads at end of life."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
